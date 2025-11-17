@@ -1,0 +1,8 @@
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows10.0.19041.0\INVOICEMANAGEMENT.Calculator.resources
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows10.0.19041.0\INVOICEMANAGEMENT.Form1.resources
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows10.0.19041.0\INVOICEMANAGEMENT.csproj.GenerateResource.cache
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows10.0.19041.0\INVOICEMANAGEMENT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows10.0.19041.0\INVOICEMANAGEMENT.AssemblyInfoInputs.cache
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows10.0.19041.0\INVOICEMANAGEMENT.AssemblyInfo.cs
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows10.0.19041.0\INVOICEMANAGEMENT.csproj.CoreCompileInputs.cache
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows10.0.19041.0\INVOICEMANAGEMENT.sourcelink.json

@@ -1,0 +1,17 @@
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\bin\Debug\net6.0-windows\INVOICEMANAGEMENT.exe
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\bin\Debug\net6.0-windows\INVOICEMANAGEMENT.dll
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows\INVOICEMANAGEMENT.Calculator.resources
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows\INVOICEMANAGEMENT.Form1.resources
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows\INVOICEMANAGEMENT.csproj.GenerateResource.cache
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows\INVOICEMANAGEMENT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows\INVOICEMANAGEMENT.AssemblyInfoInputs.cache
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows\INVOICEMANAGEMENT.AssemblyInfo.cs
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows\INVOICEMANAGEMENT.csproj.CoreCompileInputs.cache
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows\INVOICEMANAGEMENT.dll
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows\refint\INVOICEMANAGEMENT.dll
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows\INVOICEMANAGEMENT.pdb
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\bin\Debug\net6.0-windows\INVOICEMANAGEMENT.deps.json
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\bin\Debug\net6.0-windows\INVOICEMANAGEMENT.runtimeconfig.json
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\bin\Debug\net6.0-windows\INVOICEMANAGEMENT.pdb
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows\INVOICEMANAGEMENT.genruntimeconfig.cache
+C:\Users\simra\source\repos\INVOICEMANAGEMENT\INVOICEMANAGEMENT\obj\Debug\net6.0-windows\ref\INVOICEMANAGEMENT.dll
